@@ -10,6 +10,10 @@ Heart rate can shape a soundtrack while its musical identity is still audible. T
 
 This repository contains selected signal-processing and evaluation code from the project. The example generates its inputs in memory and illustrates offline morphing with an already aligned pulse grid. The original study inputs and outputs are held separately.
 
+## Historical listening
+
+[Listen to two examples used for the SIGGRAPH Asia 2026 poster](historical-listening/README.md). These finished mixes are archived examples from the poster stage.
+
 ## Run the example
 
 Use Python 3.11. A virtual environment is recommended.
@@ -37,6 +41,6 @@ For the optional native streaming check, install `pylibrb==0.1.2` where supporte
 
 ## Permission and reuse
 
-The source code in this repository is available under the [MIT License](LICENSE). You can use, modify, and redistribute it, including commercially, without requesting separate permission. Keep the copyright and license notice with copies or substantial portions of the source. Dependencies, the poster, and recordings on the linked sites have their own terms.
+The source code in this repository is available under the [MIT License](LICENSE). You can use, modify, and redistribute it, including commercially, without requesting separate permission. Keep the copyright and license notice with copies or substantial portions of the source. Dependencies, the poster, and the historical audio mixes have their own terms. See the [audio credits](historical-listening/README.md).
 
 To suggest a change, fork the repository, run the synthetic example after editing, and open a pull request explaining the change. If you use the project in research, please cite the [poster paper](https://doi.org/10.1145/3829333.3847904).

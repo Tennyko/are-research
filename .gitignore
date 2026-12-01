@@ -12,3 +12,8 @@
 !/eval/
 /eval/*
 !/eval/bpm_track.py
+!/historical-listening/
+/historical-listening/*
+!/historical-listening/README.md
+!/historical-listening/poster-morph.mp3
+!/historical-listening/poster-off-on.mp3
