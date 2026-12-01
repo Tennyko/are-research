@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/demo_synthetic.py
+!/fusion.py
+!/morph_schedule.py
+!/tstretch.py
+!/analyze_track.py
+!/test_rubberband_realtime.py
+!/eval/
+/eval/*
+!/eval/bpm_track.py
